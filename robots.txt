@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sahamuskan.github.io/MyWebsite/sitemap.xml
+Sitemap: https://muskansaha.me/sitemap.xml

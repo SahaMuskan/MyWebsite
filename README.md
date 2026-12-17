@@ -3,7 +3,7 @@
 Professional single-page site for a **credit-risk / model-risk specialist**, hosted on
 **GitHub Pages**. Static HTML/CSS/JS — no build step, no tracking, no cookies.
 
-**Live:** https://sahamuskan.github.io/MyWebsite/
+**Live:** https://muskansaha.me/
 
 ## Structure
 ```
